@@ -31,6 +31,12 @@ app.use(cors({
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH'],
   credentials: true
 }));
+
+// app.use(cors({
+//   origin: ['https://your-frontend-url.com', 'http://localhost:3000'],
+//   credentials: true
+// }));
+
 app.use(bodyParser.json());
 
 // Tambahkan middleware untuk file statis dengan path absolut

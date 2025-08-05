@@ -46,6 +46,10 @@ CREATE TABLE "Categories" (
   "updatedAt" TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
+ALTER TABLE "Orders" 
+ADD COLUMN "customerName" VARCHAR(255),
+ADD COLUMN "customerPhone" VARCHAR(50);
+
 -- Insert default categories
 INSERT INTO "Categories" ("name", "displayName", "description") VALUES
 ('makanan', 'Makanan', 'Menu makanan utama'),
